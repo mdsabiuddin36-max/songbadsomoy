@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dev-dist/
+data/
+uploads/
+run-local.sh
+.env
+.env.*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
